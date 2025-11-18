@@ -1,7 +1,7 @@
 #include <stdio.h>
 
 int main() {
-    int Harshith = 10, b = 20, sum;
+    int Harshi = 10, b = 20, sum;
 
     sum = a + b;
 
